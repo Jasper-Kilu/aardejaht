@@ -28,11 +28,21 @@ for (let y = 0; y < map.length; y++) {
     for (let x = 0; x < map[y].length; x++) {
         const tile = map[y][x];
         const cell = document.createElement("div");
-        cell.className = "cell";
+        cell.className = "cell";  
+        if (tile === "#"); {
+            cell.classList.add("wall");
+        }
+        if (tile === "T") {
+            cell.textContent = "99";
+        }
+        if (x === playerX && y === playerY) {
+            cell.textContent = "👾";
+        }
+
         board.appendChild(cell);
     }
 }
 
 
 
-
+;
