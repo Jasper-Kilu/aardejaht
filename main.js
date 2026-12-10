@@ -9,3 +9,12 @@ let playerY = 0;
 
 console.log(playerName + ' on asukohal x=' + playerX + ', y=' + playerY);
 
+const map = [
+    "###########",
+    "#.##......#",
+    "#.#..#....#",
+    "#.####....#",
+    "#..#...#..#",
+    "#....###..#",
+    "###########",
+];
