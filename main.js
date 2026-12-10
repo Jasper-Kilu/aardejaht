@@ -19,12 +19,17 @@ const map = [
     "###########",
 ];
 
+const board = document.getElementById("board");
+board.style.gridTemplateColumns = 'repeat(' + map[0].length + ', 48px)';
+
 for (let y = 0; y < map.length; y++) {
     console.log(map[y]);
 
     for (let x = 0; x < map[y].length; x++) {
         const tile = map[y][x];
-        console.log("x = " + x + ", y = " + y + ", tile = " + tile);
+        const cell = document.createElement("div");
+        cell.className = "cell";
+        board.appendChild(cell);
     }
 }
 
