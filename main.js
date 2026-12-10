@@ -21,6 +21,11 @@ const map = [
 
 for (let y = 0; y < map.length; y++) {
     console.log(map[y]);
+
+    for (let x = 0; x < map[y].length; x++) {
+        const tile = map[y][x];
+        console.log("x = " + x + ", y = " + y + ", tile = " + tile);
+    }
 }
 
 
